@@ -1,4 +1,4 @@
-// --- Carousel and Modal Functionality ---
+
 
 let currentSlide = 0;
 const productList = document.querySelector('.product-list');
@@ -6,7 +6,7 @@ const slides = document.querySelectorAll('.product-item');
 const indicators = document.querySelectorAll('.indicator');
 const totalSlides = slides.length;
 
-// Pre-defined product data for the modal
+
 const products = [
     {
         name: "AuraFlow Earbuds",
@@ -82,42 +82,42 @@ const products = [
     }
 ];
 
-// Function to update the carousel slide position
+
 function updateSlide() {
-    const slideWidth = productList.clientWidth; // Get the visible width of the carousel
+    const slideWidth = productList.clientWidth; 
     productList.style.transform = `translateX(${-currentSlide * slideWidth}px)`;
     
-    // Update active indicator
+  
     indicators.forEach((indicator, index) => {
         indicator.classList.toggle('active', index === currentSlide);
     });
 }
 
-// Navigate to the next slide
+
 function nextSlide() {
     currentSlide = (currentSlide + 1) % totalSlides;
     updateSlide();
 }
 
-// Navigate to the previous slide
+
 function prevSlide() {
     currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
     updateSlide();
 }
 
-// Navigate to a specific slide using indicators
+
 function goToSlide(index) {
     currentSlide = index;
     updateSlide();
 }
 
-// Display product details in a modal
+
 function showDetails(index) {
     const product = products[index];
     const modal = document.getElementById('detailModal');
     const content = document.getElementById('modalContent');
     
-    // Construct the HTML for the modal content
+  
     content.innerHTML = `
         <h2 style="font-size: 2.5rem; margin-bottom: 1.25rem; color: #00f5ff;">${product.name}</h2>
         <p style="font-size: 1.1rem; line-height: 1.6; margin-bottom: 1.875rem; color: rgba(255,255,255,0.8);">${product.description}</p>
@@ -135,12 +135,12 @@ function showDetails(index) {
     modal.classList.add('show');
 }
 
-// Close the product details modal
+
 function closeDetails() {
     document.getElementById('detailModal').classList.remove('show');
 }
 
-// Event Listeners for controls and keyboard navigation
+
 document.getElementById('nextBtn').addEventListener('click', nextSlide);
 document.getElementById('prevBtn').addEventListener('click', prevSlide);
 
@@ -150,17 +150,18 @@ document.getElementById('detailModal').addEventListener('click', (e) => {
     }
 });
 
-// Keyboard navigation
+
+
 document.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowRight') nextSlide();
     if (e.key === 'ArrowLeft') prevSlide();
     if (e.key === 'Escape') closeDetails();
 });
 
-// Auto-advance carousel for user convenience
+
 let autoAdvance = setInterval(nextSlide, 5000);
 
-// Pause auto-advance when the user interacts with the carousel
+
 document.querySelector('.carousel').addEventListener('mouseenter', () => {
     clearInterval(autoAdvance);
 });
@@ -169,5 +170,5 @@ document.querySelector('.carousel').addEventListener('mouseleave', () => {
     autoAdvance = setInterval(nextSlide, 5000);
 });
 
-// Initialize the carousel on page load
+
 updateSlide();
