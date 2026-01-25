@@ -1,19 +1,20 @@
-🎵 Soundwave
-Soundwave is a simple and interactive web project that visualizes sound waves and enhances the audio experience with a modern UI.
+## 🎵 Soundwave
 
-🚀 Features
-Interactive sound wave design
-Responsive and clean UI
-Smooth animations
-Built using HTML, CSS, and JavaScript
+**Soundwave** is a simple and interactive web project that visualizes sound waves and enhances the audio experience with a modern UI.
 
-🛠️ Tech Stack
-HTML
-CSS
-JavaScript
+### 🚀 Features
+- Interactive sound wave design  
+- Responsive and clean UI  
+- Smooth animations  
+- Built using HTML, CSS, and JavaScript  
 
-🌐 Live Demo
+### 🛠️ Tech Stack
+- HTML  
+- CSS  
+- JavaScript  
+
+### 🌐 Live Demo
 👉 https://aaditya0411.github.io/Soundwave/
 
-👤 Author
-Aaditya Goswami
+### 👤 Author
+**Aaditya Goswami**
