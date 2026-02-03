@@ -16,5 +16,4 @@
 ### 🌐 Live Demo
 👉 https://aaditya0411.github.io/Soundwave/
 
-### 👤 Author
-**Aaditya Goswami**
+
